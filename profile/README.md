@@ -8,7 +8,7 @@
 Maintained [Tree-sitter](https://tree-sitter.github.io/tree-sitter/) grammars, forked from their upstreams and looked
 after by AI agents. They are consumed by
 [tree-sitter-language-pack](https://github.com/xberg-io/tree-sitter-language-pack) and are not published to any
-package registry on their own.
+package registry. Releases are GitHub tags.
 
 | Grammar                                                                           | Forked from                                                                                 |
 | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |

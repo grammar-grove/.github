@@ -2,6 +2,7 @@
 
 - `profile/`: the organization profile and brand assets (logo, avatar, banner, social cards).
 - `.github/workflows/grammar-ci.yml`: the CI every grammar repository calls.
+- `.github/workflows/grammar-release.yml`: tags and releases a new `tree-sitter.json` version once CI passes.
 - `.github/ISSUE_TEMPLATE/`: the default issue forms for every repository.
 - `SECURITY.md`: the default security policy.
 
