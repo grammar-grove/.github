@@ -1,0 +1,8 @@
+[hooks]
+stages = ["pre-commit"]
+
+[hooks.builtin]
+lint = { enabled = true }
+fmt = { enabled = true }
+file_safety = { enabled = true }
+commit = { stages = ["commit-msg"] }

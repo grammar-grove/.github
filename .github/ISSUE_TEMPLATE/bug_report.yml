@@ -1,0 +1,30 @@
+name: Parse bug
+description: The grammar parses valid code wrongly, or a query highlights it wrongly.
+labels: [bug]
+body:
+  - type: textarea
+    id: snippet
+    attributes:
+      label: Code that fails
+      description: The smallest snippet that shows the problem.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: What it should parse or highlight as, with a link to the language reference if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Output of `tree-sitter parse`, or a description of the wrong highlighting.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Commit and dialect
+      description: Grammar commit, plus the language dialect or version the snippet is written in.
