@@ -8,3 +8,5 @@
 
 GitHub has no API for the organization avatar or a repository's social preview image. Upload `profile/assets/avatar.png`
 and the matching `profile/assets/social/*.png` in the settings pages after changing them.
+
+[License](../LICENSE): MIT.
