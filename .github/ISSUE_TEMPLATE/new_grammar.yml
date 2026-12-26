@@ -1,7 +1,7 @@
 name: New grammar
 description: Ask for a grammar to be forked into Grammar Grove.
 title: "Add grammar: "
-labels: [grammar-request]
+labels: [grammar-request, fork]
 body:
   - type: input
     id: upstream
