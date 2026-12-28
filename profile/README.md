@@ -19,7 +19,7 @@ To have a grammar forked into the Grove,
 - why a fork is needed: open bugs, missing syntax or an unmaintained upstream, with a snippet that parses wrongly if
   you have one.
 
-The upstream must be permissively licensed: MIT, Apache-2.0, BSD-2/3-Clause, ISC, 0BSD, Unlicense or CC0-1.0. Grammars
+The upstream must be permissively licensed: MIT, MIT-0, Apache-2.0, BSD-2/3-Clause, ISC, 0BSD, Unlicense or CC0-1.0. Grammars
 without a license, or with a copyleft or source-available one, are not forked.
 
 For a problem with a grammar that is already here, open the issue in that grammar's repository.
